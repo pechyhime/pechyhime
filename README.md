@@ -4,8 +4,8 @@
 
 ```ts
 class Pechyhime {
-    ProgrammingLanguages: string[] = [ "Lua", "C#", "Rust (maybe)"];
-    SpokenLanguages: string[] = [ "Ukrainian (native)", "Belarusian", "English", "Esperanto", "Toki Pona" ];
+    ProgrammingLanguages: string[] = [ "Lua", "Rust (maybe)"];
+    SpokenLanguages: string[] = [ "Ukrainian (native)", "English" ];
     Age: number = 19;
     Identity: string = "Trans♀ & Lesbian 🏳️‍⚧️💖";
 }
